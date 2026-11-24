@@ -159,31 +159,6 @@
     "key": "cs70/l20-random-variables-ii-linearity-of-expectation-6f2bddb068",
     "format": "md"
   },
-  "cs70/Homework/hw02.md": {
-    "file": "cs70/Homework/hw02.md",
-    "key": "cs70/hw02-192392887c",
-    "format": "md"
-  },
-  "cs70/Homework/hw04.md": {
-    "file": "cs70/Homework/hw04.md",
-    "key": "cs70/hw04-dd9e2cfc90",
-    "format": "md"
-  },
-  "cs70/Homework/hw05.md": {
-    "file": "cs70/Homework/hw05.md",
-    "key": "cs70/hw05-ed532187c6",
-    "format": "md"
-  },
-  "cs70/Homework/Solutions/hw07-sol.md": {
-    "file": "cs70/Homework/Solutions/hw07-sol.md",
-    "key": "cs70/hw07-sol-14a680db05",
-    "format": "md"
-  },
-  "cs70/Homework/Solutions/hw08-sol.md": {
-    "file": "cs70/Homework/Solutions/hw08-sol.md",
-    "key": "cs70/hw08-sol-1e85374226",
-    "format": "md"
-  },
   "cs70/Exams and Quizzes/Midterm 1/Chinese Remainder Theorem Approaches.md": {
     "file": "cs70/Exams and Quizzes/Midterm 1/Chinese Remainder Theorem Approaches.md",
     "key": "cs70/chinese-remainder-theorem-approaches-3402daf762",
@@ -364,19 +339,19 @@
     "key": "cs70/l22-variance-and-covariance-8c7a65e322",
     "format": "md"
   },
-  "cs70/Homework/hw09.md": {
-    "file": "cs70/Homework/hw09.md",
-    "key": "cs70/hw09-7bc90f98a9",
+  "cs70/Course Notes/N23 Concentration Inequalities and the Laws of Large Numbers.md": {
+    "file": "cs70/Course Notes/N23 Concentration Inequalities and the Laws of Large Numbers.md",
+    "key": "cs70/n23-concentration-inequalities-and-the-laws-of-large-numbers-796f6d2261",
     "format": "md"
   },
-  "cs70/Homework/hw10.md": {
-    "file": "cs70/Homework/hw10.md",
-    "key": "cs70/hw10-97e09cadca",
+  "cs70/Course Notes/N24 Continuous Probability Distributions.md": {
+    "file": "cs70/Course Notes/N24 Continuous Probability Distributions.md",
+    "key": "cs70/n24-continuous-probability-distributions-0d01e7f8aa",
     "format": "md"
   },
-  "cs70/Homework/hw11.md": {
-    "file": "cs70/Homework/hw11.md",
-    "key": "cs70/hw11-01c8895106",
+  "cs70/Exams and Quizzes/CS70 Quiz Bank Analysis.md": {
+    "file": "cs70/Exams and Quizzes/CS70 Quiz Bank Analysis.md",
+    "key": "cs70/cs70-quiz-bank-analysis-ca2a95ed71",
     "format": "md"
   },
   "datac104/Lecture Notes/In Class Notes/Week 4 Lecture Notes.md": {
@@ -2024,12 +1999,8 @@
     "file": "attachments/Pasted image 20261019154956.png",
     "format": "png"
   },
-  "attachments/cs70-hw05-graph.png": {
-    "file": "attachments/cs70-hw05-graph.png",
-    "format": "png"
-  },
-  "attachments/cs70-hw05-mountain-range.png": {
-    "file": "attachments/cs70-hw05-mountain-range.png",
+  "attachments/cs70-n23-figure-1-seesaw.png": {
+    "file": "attachments/cs70-n23-figure-1-seesaw.png",
     "format": "png"
   }
 }

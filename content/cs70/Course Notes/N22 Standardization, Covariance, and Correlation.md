@@ -115,3 +115,5 @@ a=\pm\frac{\sigma(Y)}{\sigma(X)},\qquad b=\mu_Y-a\mu_X.
 $$
 
 Thus perfect positive or negative correlation means an exact affine relationship, apart from outcomes of probability zero.
+
+**Next note** · [[cs70/Course Notes/N23 Concentration Inequalities and the Laws of Large Numbers|Note 23 — Concentration Inequalities and the Laws of Large Numbers]]

@@ -29,6 +29,10 @@ const allNotes = () => courses().flatMap((c) => c.notes.map((n) => ({ ...n, cour
 const findNote = (key) => allNotes().find((n) => n.key === key);
 const pins = () => store.get("pins", []);
 const noteHref = (n) => `#/n/${n.key}`;
+const CS70_COURSE_NOTES = "cs70/Course Notes";
+const isCS70CourseNote = (note) => note?.file?.slice(0, note.file.lastIndexOf("/")) === CS70_COURSE_NOTES;
+const sortCS70CourseNotes = (notes) => [...notes].sort((a, b) =>
+  b.title.localeCompare(a.title, "en", { numeric: true, sensitivity: "base" }));
 
 async function loadNote(key) {
   if (!noteCache.has(key)) {
@@ -155,8 +159,8 @@ function renderSidebar(route) {
       const id = `sb-branch-${branchId++}`;
       return `<div class="sb-branch">${toggle(key, name, open, id, true)}<div id="${id}" class="sb-children" ${open ? "" : "hidden"}>${children(branch, c, key)}</div></div>`;
     }).join("");
-    const notes = path === "cs70/Course Notes"
-      ? [...tree.notes].sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true, sensitivity: "base" }))
+    const notes = path === CS70_COURSE_NOTES
+      ? sortCS70CourseNotes(tree.notes)
       : sortNotes(tree.notes, noteSort);
     return folders + notes.map((n) => `<a class="sb-item" href="#/n/${c.id}/${n.slug}" title="${esc(n.title)}" ${activeNote?.key === `${c.id}/${n.slug}` ? 'aria-current="page"' : ""}>${icon("sticky-note", 14, "note-icon")}<span class="lbl">${esc(n.title)}</span></a>`).join("");
   };
@@ -303,7 +307,10 @@ function renderNote(route) {
   const main = document.createElement("main");
   main.className = "main note-main";
   const c = course(route.course);
-  const list = c ? sortNotes(c.notes, noteSort) : [];
+  const courseNotes = c?.notes ?? [];
+  const list = isCS70CourseNote(n)
+    ? sortCS70CourseNotes(courseNotes.filter(isCS70CourseNote)).reverse()
+    : sortNotes(courseNotes, noteSort);
   const i = list.findIndex((x) => x.slug === route.slug);
   const isPinned = () => pins().includes(key);
 
