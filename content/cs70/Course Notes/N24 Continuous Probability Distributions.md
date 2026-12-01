@@ -298,3 +298,5 @@ $$
 $$
 
 This agrees with (5). The geometric parameter $p$ is a probability per trial, while the exponential parameter $\lambda$ is a rate per unit time and can exceed $1$.
+
+**Next note** · [[cs70/Course Notes/N25 The Normal Distribution and the Central Limit Theorem|Note 25 — The Normal Distribution and the Central Limit Theorem]]

@@ -354,6 +354,11 @@
     "key": "cs70/cs70-quiz-bank-analysis-ca2a95ed71",
     "format": "md"
   },
+  "cs70/Course Notes/N25 The Normal Distribution and the Central Limit Theorem.md": {
+    "file": "cs70/Course Notes/N25 The Normal Distribution and the Central Limit Theorem.md",
+    "key": "cs70/n25-the-normal-distribution-and-the-central-limit-theorem-2901e55ada",
+    "format": "md"
+  },
   "datac104/Lecture Notes/In Class Notes/Week 4 Lecture Notes.md": {
     "file": "datac104/Lecture Notes/In Class Notes/Week 4 Lecture Notes.md",
     "key": "datac104/week-4-lecture-notes-da0d75b3bd",
@@ -2001,6 +2006,22 @@
   },
   "attachments/cs70-n23-figure-1-seesaw.png": {
     "file": "attachments/cs70-n23-figure-1-seesaw.png",
+    "format": "png"
+  },
+  "attachments/cs70-n25-figure-1-normal-densities.png": {
+    "file": "attachments/cs70-n25-figure-1-normal-densities.png",
+    "format": "png"
+  },
+  "attachments/cs70-n25-figure-2-joint-density.png": {
+    "file": "attachments/cs70-n25-figure-2-joint-density.png",
+    "format": "png"
+  },
+  "attachments/cs70-n25-figure-3-half-plane-rotation.png": {
+    "file": "attachments/cs70-n25-figure-3-half-plane-rotation.png",
+    "format": "png"
+  },
+  "attachments/cs70-n25-figure-4-buffons-needle.png": {
+    "file": "attachments/cs70-n25-figure-4-buffons-needle.png",
     "format": "png"
   }
 }

@@ -805,6 +805,17 @@
           "description": "Compares question families across CS70 Quizzes 0-9, their relationships to course notes, homework, and discussions, recurring construction patterns, practice priorities, and answer-key caveats.",
           "file": "cs70/Exams and Quizzes/CS70 Quiz Bank Analysis.md",
           "format": "md"
+        },
+        {
+          "slug": "n25-the-normal-distribution-and-the-central-limit-theorem-2901e55ada",
+          "title": "N25 The Normal Distribution and the Central Limit Theorem",
+          "lectures": "",
+          "created": "December 1, 2026",
+          "updated": "December 1, 2026",
+          "type": "Course Notes",
+          "description": "Defines the normal distribution, standardizes it by shifting and scaling, and derives its mean and variance. Uses rotational symmetry to show that linear combinations of independent normals are normal, states the central limit theorem, and computes the crossing probability in Buffon's needle problem.",
+          "file": "cs70/Course Notes/N25 The Normal Distribution and the Central Limit Theorem.md",
+          "format": "md"
         }
       ]
     },
